@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Computer science research portfolio of Sneha Gupta: cybersecurity, software engineering, and artificial intelligence.">
+  <title>Sneha Gupta | Research Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">Sneha Gupta<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#background">Background</a>
+      <a href="article.html">Article <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="intro-title">
+    <div>
+      <p class="eyebrow">Computer science · Rowan University</p>
+      <h1 id="intro-title">Sneha Gupta<span class="brand-dot">.</span></h1>
+      <p class="hero-subtitle">Cybersecurity, software engineering &amp; AI</p>
+      <p>Computer Science student at Rowan University, exploring software development, artificial intelligence and cybersecurity.</p>
+      <p class="intro-detail">Research interests: cybersecurity across software and networks, dependable software systems, and responsible AI adoption.</p>
+      <div class="hero-actions">
+        <a class="button" href="article.html">Read my article <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <aside class="hero-aside" aria-label="Research interests">
+      <p class="eyebrow">Research interests</p>
+      <p>Network security &amp; threat detection</p>
+      <p>Secure software development</p>
+      <p>AI &amp; software reliability</p>
+
+    </aside>
+  </section>
+
+  <section id="work" class="section">
+    <div class="section-heading">
+      <h2>Selected work</h2>
+      <p>Four projects</p>
+    </div>
+    <div class="projects">
+      <article class="project featured-project">
+        <div class="featured-main">
+          <p class="tag">Featured project · Web engineering</p>
+          <h3>Zellio Nepal</h3>
+          <p class="project-lead">An electric scooter website built around a consistent product catalog and a customer booking workflow.</p>
+          <h4>Design question</h4>
+          <p>How can model information, variant prices, product images and a booking workflow fit together in a responsive website?</p>
+          <h4>Technical challenge</h4>
+          <p>Connecting the frontend to an external service while maintaining a smooth user experience helped me understand the challenges of integrating different technologies within a single application.</p>
+          <h4>Implementation and testing</h4>
+          <p>Model detail pages, a reusable product layout, responsive WebP assets and a Google Apps Script booking integration. I focused on checking form submissions, page navigation, responsive layouts, and data handling. For the booking system, I checked whether information was being transferred correctly to Google Sheets and identified where communication between the frontend and backend could fail.</p>
+          <a class="text-link" href="https://github.com/SnehaGupta-20/zellio-nepal-website">View source on GitHub ↗</a>
+        </div>
+        <div class="featured-details">
+          <h4>System components</h4>
+          <ul class="feature-list"><li>Product catalog and model pages</li><li>Variant pricing and responsive imagery</li><li>Customer booking flow</li></ul>
+          <div class="hairline"></div>
+          <h4>Technologies</h4>
+          <ul class="skills"><li>Next.js</li><li>TypeScript</li><li>React</li><li>Tailwind CSS</li><li>Google Apps Script</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <p class="tag">Applied AI</p>
+        <h3>DocuChat</h3>
+        <p>Local PDF question answering using retrieval-augmented generation.</p>
+        <h4>Design question</h4><p>How can a language model answer questions using information retrieved from a PDF locally?</p>
+        <h4>Technical challenge</h4><p>Retrieving relevant document passages so that the model has useful context for a question.</p><h4>Implementation</h4><p>Document retrieval with Sentence Transformers and ChromaDB, paired with the Llama 3.2 model.</p>
+        <ul class="skills"><li>Python</li><li>ChromaDB</li><li>Sentence Transformers</li><li>Llama 3.2</li></ul>
+        <a class="text-link" href="https://github.com/SnehaGupta-20/DocuChat">View repository ↗</a>
+      </article>
+      <article class="project">
+        <p class="tag">Cybersecurity</p>
+        <h3>NetWatch</h3>
+        <p>A network-security monitoring dashboard with rule-driven detection and risk scores.</p>
+        <h4>Design question</h4><p>How can network activity be turned into useful security signals and prioritized by risk?</p>
+        <h4>Technical challenge</h4><p>Turning network signals into meaningful security alerts and prioritizing them with risk scoring.</p><h4>Implementation</h4><p>Rule-based threat detection, traffic data analysis and interactive visualizations in a Streamlit dashboard.</p>
+        <ul class="skills"><li>Python</li><li>Pandas</li><li>Streamlit</li><li>Plotly</li></ul>
+        <a class="text-link" href="https://github.com/SnehaGupta-20/NetWatch">View repository ↗</a>
+      </article>
+      <article class="project">
+        <p class="tag">Software engineering</p>
+        <h3>InternTrack</h3>
+        <p>An internship application tracker for organizing application records.</p>
+        <h4>Design question</h4><p>How can application information be stored, updated and retrieved without a separate server?</p>
+        <h4>Technical challenge</h4><p>Keeping application records, search results, filters and persistent browser storage consistent.</p><h4>Implementation</h4><p>Create, edit and delete records, search and filter applications, and retain data using browser local storage.</p>
+        <ul class="skills"><li>Next.js</li><li>TypeScript</li><li>React</li><li>Tailwind CSS</li></ul>
+        <a class="text-link" href="https://github.com/SnehaGupta-20/InternTrack">View repository ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="article-band" aria-labelledby="article-heading">
+    <div>
+      <p class="eyebrow">Research perspective</p>
+      <h2 id="article-heading">Can We Really Trust AI-Generated Code?</h2>
+      <p>AI-generated code is useful, but I would never trust it without testing and human review.</p>
+    </div>
+    <a class="button button-light" href="article.html">Read the article <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section id="background" class="section background-section">
+    <div>
+      <h2>Background</h2>
+      <div class="education">
+        <h3>Rowan University</h3>
+        <p>B.S. in Computer Science · Expected May 2028</p>
+        <p>Artificial Intelligence concentration · Cybersecurity minor</p>
+
+      </div>
+      <h3>Technical skills</h3>
+      <ul class="skills" aria-label="Technical skills">
+        <li>Python</li><li>Java</li><li>Git</li><li>TypeScript</li><li>Next.js</li><li>React</li><li>Streamlit</li><li>Pandas</li>
+      </ul>
+      
+    </div>
+    <aside class="curiosity">
+      <p class="eyebrow">Research direction</p>
+      <h3>Secure and dependable systems</h3>
+      <p>How can we detect and address security weaknesses across software and networks, while evaluating the reliability of emerging tools such as AI?</p>
+      <a class="text-link" href="article.html">Explore this perspective ↗</a>
+    </aside>
+  </section>
+
+  <section id="contact" class="contact section">
+    <h2>Get in touch</h2>
+    <p class="contact-links"><a href="mailto:snehaaguptaa50@gmail.com">snehaaguptaa50@gmail.com</a> <span aria-hidden="true">·</span> <a href="https://github.com/SnehaGupta-20">GitHub ↗</a></p>
+  </section>
+</main>
+<footer class="wrap footer"><span>Sneha Gupta</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
